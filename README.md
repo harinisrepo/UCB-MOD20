@@ -41,5 +41,6 @@ Feature importance analysis based on logistic regression coefficients identified
 ---
 ### Files Included
 - Jupyter Notebook(s) containing EDA and baseline modeling
+- Data file is too large and cannot upload in Github seperately. Use this link to access the data: https://drive.google.com/file/d/1lCFD1b8nhE5uQu4IFH-d5Uc3pWF_cbYr/view?usp=sharing
 - README.md
 
